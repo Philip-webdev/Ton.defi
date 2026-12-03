@@ -42,6 +42,7 @@ import VendorRegister from "./components/vendor-register";
 import AIFoodAssistant from "./components/ai-assistant";
 import InstitutionalDashboard from "./components/institutional";
 import TrustLayerComponent from "./components/trust";
+import MallWorld from "./components/mall/MallWorld";
 
 function AppWrapper() {
   return (
@@ -121,6 +122,7 @@ function App() {
           <Route path="/ai-assistant" element={<AIFoodAssistant />} />
           <Route path="/institutional" element={<InstitutionalDashboard />} />
           <Route path="/trust" element={<TrustLayerComponent />} />
+          <Route path="/malls" element={<MallWorld />} />
          
       </Routes>
     </div>

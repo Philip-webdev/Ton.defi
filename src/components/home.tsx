@@ -487,6 +487,65 @@ export default function CampusPlanner() {
               </div>
             </div>
 
+            {/* 3D Mall World */}
+            <div
+              onClick={() => navigate("/malls")}
+              style={{
+                position: "relative",
+                overflow: "hidden",
+                marginBottom: 24,
+                borderRadius: 22,
+                padding: "18px 18px 16px",
+                background: "linear-gradient(135deg, #2A160B 0%, #171311 52%, #0B0A0C 100%)",
+                border: `1px solid ${colors.border}`,
+                cursor: "pointer",
+                animation: "fadeInUp .5s ease both",
+                animationDelay: ".12s",
+              }}
+            >
+              <div style={{
+                position: "absolute", right: -46, top: -54, width: 170, height: 170,
+                borderRadius: "50%", background: "radial-gradient(circle, rgba(242,107,33,0.4), transparent 68%)",
+              }} />
+              <div style={{
+                position: "absolute", right: 52, bottom: -70, width: 150, height: 150,
+                borderRadius: "50%", background: "radial-gradient(circle, rgba(212,175,55,0.24), transparent 66%)",
+              }} />
+              <div style={{ position: "relative" }}>
+                <div style={{
+                  display: "inline-flex", alignItems: "center", gap: 6,
+                  padding: "5px 9px", borderRadius: 100,
+                  background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.1)",
+                  fontSize: 8.5, fontWeight: 800, letterSpacing: 1.6, color: "rgba(255,255,255,0.66)",
+                }}>
+                  <Building2 size={11} /> 3D MALL WORLD
+                </div>
+                <div style={{ marginTop: 12, fontSize: 20, fontWeight: 700, color: "white", letterSpacing: "-0.4px", lineHeight: 1.15 }}>
+                  Walk the aisles<br />before you buy.
+                </div>
+                <div style={{ marginTop: 7, fontSize: 11.5, lineHeight: 1.55, color: "rgba(255,255,255,0.55)", maxWidth: 250 }}>
+                  Step inside Bokku, Justrite, FoodCo and A-five — orbit the room, move closer and pick your items.
+                </div>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 15 }}>
+                  <div style={{ display: "flex", gap: 6 }}>
+                    {[
+                      ["B", "#F26B21"], ["J", "#1D5BFF"], ["F", "#1F8A4C"], ["A", "#D4AF37"],
+                    ].map(([letter, color]) => (
+                      <span key={letter} style={{
+                        width: 26, height: 26, borderRadius: "50%",
+                        display: "flex", alignItems: "center", justifyContent: "center",
+                        fontSize: 10, fontWeight: 800, color,
+                        background: `${color}1F`, border: `1px solid ${color}55`,
+                      }}>{letter}</span>
+                    ))}
+                  </div>
+                  <span style={{ display: "inline-flex", alignItems: "center", gap: 5, fontSize: 11, fontWeight: 700, color: "#FFC145" }}>
+                    Enter world <ArrowUpRight size={13} />
+                  </span>
+                </div>
+              </div>
+            </div>
+
             {/* Quick Actions */}
             <div className="action-grid" style={{ animation: "fadeInUp .5s ease both", animationDelay: ".15s" }}>
               {[
